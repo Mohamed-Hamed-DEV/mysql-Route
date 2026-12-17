@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1200" height="820" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="600" y="38" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e293b">Part 1: Musicana Records — ERD (Chen Notation)</text>
+
+  <!-- ==================== LINES: RELATIONSHIPS ==================== -->
+  <g stroke="#334155" stroke-width="2">
+    <!-- Musician - Produces - Album -->
+    <line x1="370" y1="305" x2="530" y2="220"/>
+    <line x1="650" y1="220" x2="810" y2="220"/>
+
+    <!-- Musician - Performs - Song -->
+    <line x1="370" y1="335" x2="530" y2="460"/>
+    <line x1="650" y1="460" x2="810" y2="548"/>
+
+    <!-- Musician - Plays - Instrument -->
+    <line x1="300" y1="347" x2="300" y2="435"/>
+    <line x1="300" y1="525" x2="300" y2="613"/>
+
+    <!-- Album - Contains - Song -->
+    <line x1="880" y1="247" x2="880" y2="345"/>
+    <line x1="880" y1="435" x2="880" y2="533"/>
+  </g>
+
+  <!-- ==================== LINES: ATTRIBUTES ==================== -->
+  <g stroke="#475569" stroke-width="1.6">
+    <!-- Musician attributes -->
+    <line x1="250" y1="293" x2="140" y2="210"/>
+    <line x1="295" y1="293" x2="290" y2="175"/>
+    <line x1="230" y1="320" x2="115" y2="320"/>
+    <line x1="245" y1="347" x2="140" y2="430"/>
+    <!-- Composite address children -->
+    <line x1="140" y1="430" x2="65" y2="510"/>
+    <line x1="140" y1="430" x2="185" y2="520"/>
+
+    <!-- Instrument attributes -->
+    <line x1="230" y1="640" x2="130" y2="640"/>
+    <line x1="300" y1="667" x2="300" y2="755"/>
+
+    <!-- Album attributes -->
+    <line x1="850" y1="193" x2="780" y2="100"/>
+    <line x1="905" y1="193" x2="945" y2="100"/>
+    <line x1="950" y1="220" x2="1075" y2="220"/>
+
+    <!-- Song attributes -->
+    <line x1="950" y1="550" x2="1075" y2="515"/>
+    <line x1="935" y1="587" x2="1055" y2="650"/>
+  </g>
+
+  <!-- ==================== ENTITIES (RECTANGLES) ==================== -->
+  <g fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5">
+    <rect x="230" y="293" width="140" height="54" rx="4"/>
+    <rect x="230" y="613" width="140" height="54" rx="4"/>
+    <rect x="810" y="193" width="140" height="54" rx="4"/>
+    <rect x="810" y="533" width="140" height="54" rx="4"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#1e3a8a" text-anchor="middle" dominant-baseline="central">
+    <text x="300" y="320">Musician</text>
+    <text x="300" y="640">Instrument</text>
+    <text x="880" y="220">Album</text>
+    <text x="880" y="560">Song</text>
+  </g>
+
+  <!-- ==================== RELATIONSHIPS (DIAMONDS) ==================== -->
+  <g fill="#fefce8" stroke="#ca8a04" stroke-width="2.2">
+    <!-- Produces -->
+    <polygon points="590,175 650,220 590,265 530,220"/>
+    <!-- Performs -->
+    <polygon points="590,415 650,460 590,505 530,460"/>
+    <!-- Plays -->
+    <polygon points="300,435 360,480 300,525 240,480"/>
+    <!-- Contains -->
+    <polygon points="880,345 940,390 880,435 820,390"/>
+  </g>
+  <g font-size="15" font-weight="bold" fill="#854d0e" text-anchor="middle" dominant-baseline="central">
+    <text x="590" y="220">Produces</text>
+    <text x="590" y="460">Performs</text>
+    <text x="300" y="480">Plays</text>
+    <text x="880" y="390">Contains</text>
+  </g>
+
+  <!-- ==================== CARDINALITIES ==================== -->
+  <g font-size="16" font-weight="bold" fill="#dc2626">
+    <!-- Produces (1 Musician : N Albums) -->
+    <text x="415" y="272">1</text>
+    <text x="770" y="210">N</text>
+
+    <!-- Performs (M Musicians : N Songs) -->
+    <text x="412" y="390">M</text>
+    <text x="765" y="515">N</text>
+
+    <!-- Plays (M Musicians : N Instruments) -->
+    <text x="314" y="375">M</text>
+    <text x="314" y="595">N</text>
+
+    <!-- Contains (1 Album : N Songs) -->
+    <text x="894" y="275">1</text>
+    <text x="894" y="515">N</text>
+  </g>
+
+  <!-- ==================== ATTRIBUTES (OVALS) ==================== -->
+  <!-- Musician Attributes -->
+  <g fill="#f8fafc" stroke="#475569" stroke-width="1.8">
+    <ellipse cx="140" cy="210" rx="62" ry="24"/>
+    <ellipse cx="290" cy="175" rx="55" ry="24"/>
+    <ellipse cx="80" cy="320" rx="68" ry="24"/>
+    <ellipse cx="140" cy="430" rx="56" ry="24"/>
+    <ellipse cx="65" cy="510" rx="48" ry="22"/>
+    <ellipse cx="185" cy="520" rx="46" ry="22"/>
+
+    <!-- Instrument Attributes -->
+    <ellipse cx="115" cy="640" rx="58" ry="24"/>
+    <ellipse cx="300" cy="755" rx="68" ry="24"/>
+
+    <!-- Album Attributes -->
+    <ellipse cx="780" cy="100" rx="58" ry="24"/>
+    <ellipse cx="945" cy="100" rx="55" ry="24"/>
+    <ellipse cx="1085" cy="220" rx="75" ry="24"/>
+
+    <!-- Song Attributes -->
+    <ellipse cx="1085" cy="515" rx="55" ry="24"/>
+    <ellipse cx="1065" cy="650" rx="55" ry="24"/>
+  </g>
+
+  <g font-size="14" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <!-- Musician -->
+    <text x="140" y="210" text-decoration="underline" font-weight="bold">id_number</text>
+    <text x="290" y="175">name</text>
+    <text x="80" y="320">phone_number</text>
+    <text x="140" y="430">address</text>
+    <text x="65" y="510" font-size="13">street</text>
+    <text x="185" y="520" font-size="13">city</text>
+
+    <!-- Instrument -->
+    <text x="115" y="640" text-decoration="underline" font-weight="bold">name</text>
+    <text x="300" y="755">musical_key</text>
+
+    <!-- Album -->
+    <text x="780" y="100" text-decoration="underline" font-weight="bold">album_id</text>
+    <text x="945" y="100">title</text>
+    <text x="1085" y="220">copyright_date</text>
+
+    <!-- Song -->
+    <text x="1085" y="515" text-decoration="underline" font-weight="bold">title</text>
+    <text x="1065" y="650">author</text>
+  </g>
+</svg>

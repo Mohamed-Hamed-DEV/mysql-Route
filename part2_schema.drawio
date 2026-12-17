@@ -1,0 +1,69 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T13:08:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram id="part2-schema" name="Part 2 Relational Schema">
+    <mxGraphModel dx="1000" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="650" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- User Table -->
+        <mxCell id="tbl_user" value="User" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="240" height="242" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_id" value="PK | &lt;b&gt;&lt;u&gt;id&lt;/u&gt;&lt;/b&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="32" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_first" value="       firstName" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="62" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_last" value="       lastName" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="92" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_phone" value="       phone" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="122" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_email" value="       email" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="152" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_role" value="       role" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="182" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="user_pass" value="       password" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_user">
+          <mxGeometry y="212" width="240" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Product Table -->
+        <mxCell id="tbl_product" value="Product" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="540" y="120" width="250" height="212" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_id" value="PK | &lt;b&gt;&lt;u&gt;id&lt;/u&gt;&lt;/b&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_product">
+          <mxGeometry y="32" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_name" value="       name" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_product">
+          <mxGeometry y="62" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_stock" value="       stock" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_product">
+          <mxGeometry y="92" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_price" value="       price" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_product">
+          <mxGeometry y="122" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_deleted" value="       isDeleted" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;" vertex="1" parent="tbl_product">
+          <mxGeometry y="152" width="250" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="prod_userid" value="FK | &lt;i&gt;user_id&lt;/i&gt; (→ User.id)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=13;fontColor=#b85450;" vertex="1" parent="tbl_product">
+          <mxGeometry y="182" width="250" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Foreign Key Relationship Arrow (Product.user_id -> User.id) -->
+        <mxCell id="fk_arrow" value="N : 1 (Owns)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeWidth=2;strokeColor=#b85450;fontColor=#b85450;fontStyle=1;fontSize=13;" edge="1" parent="1" source="prod_userid" target="user_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="317"/>
+              <mxPoint x="460" y="167"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

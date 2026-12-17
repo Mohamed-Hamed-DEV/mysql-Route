@@ -1,0 +1,212 @@
+{
+  "info": {
+    "name": "Assignment 4 - Part 3 Retail Store API",
+    "_postman_id": "a4-part3-retail-store-api",
+    "description": "Complete Postman collection for Assignment 4 Part 3 (Tasks 2 to 16).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Task 2 - Products CRUD",
+      "item": [
+        {
+          "name": "Create Product",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductName\": \"Juice\",\n  \"Price\": 12.50,\n  \"StockQuantity\": 25,\n  \"SupplierID\": 1\n}"
+            },
+            "url": "{{baseUrl}}/products"
+          }
+        },
+        {
+          "name": "Retrieve All Products",
+          "request": { "method": "GET", "url": "{{baseUrl}}/products" }
+        },
+        {
+          "name": "Retrieve Product by ID",
+          "request": { "method": "GET", "url": "{{baseUrl}}/products/1" }
+        },
+        {
+          "name": "Update Product",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductName\": \"Juice Box\",\n  \"Price\": 14.00,\n  \"StockQuantity\": 30,\n  \"SupplierID\": 1\n}"
+            },
+            "url": "{{baseUrl}}/products/1"
+          }
+        },
+        {
+          "name": "Delete Product",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/products/1" }
+        }
+      ]
+    },
+    {
+      "name": "Task 3 - Suppliers CRUD",
+      "item": [
+        {
+          "name": "Create Supplier",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"SupplierName\": \"GreenValley\",\n  \"ContactNumber\": \"01112223334\"\n}"
+            },
+            "url": "{{baseUrl}}/suppliers"
+          }
+        },
+        {
+          "name": "Retrieve All Suppliers",
+          "request": { "method": "GET", "url": "{{baseUrl}}/suppliers" }
+        },
+        {
+          "name": "Update Supplier",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"SupplierName\": \"GreenValley Co.\",\n  \"ContactNumber\": \"01112223335\"\n}"
+            },
+            "url": "{{baseUrl}}/suppliers/1"
+          }
+        },
+        {
+          "name": "Delete Supplier",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/suppliers/1" }
+        }
+      ]
+    },
+    {
+      "name": "Task 4 - Sales",
+      "item": [
+        {
+          "name": "Record a Sale",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"ProductID\": 1,\n  \"QuantitySold\": 3,\n  \"SaleDate\": \"2025-05-21\"\n}"
+            },
+            "url": "{{baseUrl}}/sales"
+          }
+        },
+        {
+          "name": "Retrieve All Sales",
+          "request": { "method": "GET", "url": "{{baseUrl}}/sales" }
+        },
+        {
+          "name": "Retrieve Sales for Specific Product",
+          "request": { "method": "GET", "url": "{{baseUrl}}/sales/product/1" }
+        }
+      ]
+    },
+    {
+      "name": "Task 5 - Schema Modifications",
+      "item": [
+        {
+          "name": "Add Category Column to Products",
+          "request": { "method": "POST", "url": "{{baseUrl}}/schema/add-category" }
+        },
+        {
+          "name": "Remove Category Column from Products",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/schema/remove-category" }
+        },
+        {
+          "name": "Change ContactNumber to VARCHAR(15)",
+          "request": { "method": "PATCH", "url": "{{baseUrl}}/schema/modify-contact" }
+        },
+        {
+          "name": "Add NOT NULL to ProductName",
+          "request": { "method": "PATCH", "url": "{{baseUrl}}/schema/product-name-not-null" }
+        }
+      ]
+    },
+    {
+      "name": "Task 6 - Seed Data",
+      "item": [
+        {
+          "name": "Insert FreshFoods, Milk, Bread, Eggs & Sale",
+          "request": { "method": "POST", "url": "{{baseUrl}}/seed" }
+        }
+      ]
+    },
+    {
+      "name": "Task 7 & 8 - Specific Updates and Deletes",
+      "item": [
+        {
+          "name": "Task 7 - Update Bread Price to 25.00",
+          "request": { "method": "PATCH", "url": "{{baseUrl}}/tasks/update-bread-price" }
+        },
+        {
+          "name": "Task 8 - Delete Product Eggs",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/tasks/delete-eggs" }
+        }
+      ]
+    },
+    {
+      "name": "Tasks 9-13 - Reporting",
+      "item": [
+        {
+          "name": "Task 9 - Total Quantity Sold per Product",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/total-sold" }
+        },
+        {
+          "name": "Task 10 - Product with Highest Stock",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/highest-stock" }
+        },
+        {
+          "name": "Task 11 - Suppliers Starting with F",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/suppliers-f" }
+        },
+        {
+          "name": "Task 12 - Products Never Sold",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/never-sold" }
+        },
+        {
+          "name": "Task 13 - All Sales with Product Name (JOIN)",
+          "request": { "method": "GET", "url": "{{baseUrl}}/reports/sales-details" }
+        }
+      ]
+    },
+    {
+      "name": "Tasks 14-16 - Admin & Permissions",
+      "item": [
+        {
+          "name": "Task 14 - Create store_manager & Grant SELECT, INSERT, UPDATE",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"password\": \"manager123\"\n}"
+            },
+            "url": "{{baseUrl}}/admin/create-manager"
+          }
+        },
+        {
+          "name": "Task 15 - Revoke UPDATE from store_manager",
+          "request": { "method": "POST", "url": "{{baseUrl}}/admin/revoke-update" }
+        },
+        {
+          "name": "Task 16 - Grant DELETE on Sales to store_manager",
+          "request": { "method": "POST", "url": "{{baseUrl}}/admin/grant-delete-sales" }
+        }
+      ]
+    }
+  ]
+}

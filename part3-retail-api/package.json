@@ -1,0 +1,13 @@
+{
+  "name": "part3-retail-api",
+  "version": "1.0.0",
+  "description": "Assignment 4 Part 3 - Retail Store RESTful API with Node.js, Express, and MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start:dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
